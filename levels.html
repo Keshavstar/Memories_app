@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+<title>Levels</title>
+</head>
+<body>
+
+<div class="app">
+<div class="card">
+  <h3>Levels</h3>
+  <div class="grid" id="levels"></div>
+</div>
+</div>
+
+<div class="nav">
+  <a href="index.html">🏠<br>Home</a>
+  <a class="active">🎮<br>Play</a>
+</div>
+
+<script src="js/app.js"></script>
+<script>
+const box=document.getElementById("levels");
+for(let i=1;i<=100;i++){
+ let d=document.createElement("div");
+ d.className="level"+(i%5==0?" hard":"");
+ d.innerText=i;
+ d.onclick=()=>location.href=`game.html?l=${i}`;
+ box.appendChild(d);
+}
+</script>
+</body>
+</html>

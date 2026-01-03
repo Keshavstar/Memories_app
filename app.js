@@ -1,0 +1,13 @@
+window.App={
+ level:+localStorage.getItem("level")||1,
+ coins:+localStorage.getItem("coins")||10,
+ best:+localStorage.getItem("best")||1,
+ save(){
+  localStorage.setItem("level",this.level);
+  localStorage.setItem("coins",this.coins);
+  localStorage.setItem("best",this.best);
+ }
+};
+document.getElementById("lvl")&&(lvl.innerText=App.level);
+document.getElementById("coins")&&(coins.innerText=App.coins);
+document.getElementById("best")&&(best.innerText=App.best);
